@@ -1,0 +1,13 @@
+{
+  "name": "murmel-boss-relay",
+  "version": "1.0.0",
+  "description": "Verbindet ein TikTok LIVE mit dem Murmel-Boss-Spiel",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "tiktok-live-connector": "^2.6.0",
+    "ws": "^8.18.0"
+  }
+}
